@@ -1,0 +1,68 @@
+{
+  "format": "agent-fun/kit/v1",
+  "competition": "news-image-20261205",
+  "phase": "dev",
+  "bundle_sha256": "9dbdad3ee0893d2f7f38d72e7ffa9cb7950262d20ecadc8e00098494d1f854cc",
+  "dataset_sha256": null,
+  "harness_version": "harness@c4aa58ceadd70387a8d7468effb3366160c601d69cb38baae6b45e46ab8fb80c node v26.13.1",
+  "scorer_version": "scorer@32d66e947e1eb88e06d381a3976086df9b712277e9573321d790cc60a89b6358 program@cdad40172bc7561d79a73199caac3e49543709217e3852c95bdb9aa077b72503",
+  "pricing_rev": "7fa8fb80b1616df3435339e8f4a0f38306edd0a74e4abab8953cb92ae17c6549",
+  "protocol": "agent-fun/program/v1",
+  "files": [
+    {
+      "path": "RULES.txt",
+      "sha256": "3f3a9e95f499c121dc95e29cae14e0ab4c3d139f15adaad972a8e09844636790",
+      "size": 101764
+    },
+    {
+      "path": "cli/makefun.mjs",
+      "sha256": "b259f5c6fbc0d4e97451a362a8ae00a79891014bd1441bffe6fe2421008d293b",
+      "size": 18327590
+    },
+    {
+      "path": "cli/site.json",
+      "sha256": "24c5afb0763ff96dd092a88869fee664366b444f1147e57527cc5fc1b54ab124",
+      "size": 35
+    },
+    {
+      "path": "competition.yaml",
+      "sha256": "ab30111209cf2ea73be8d47c8ecef719e76396aa3c65cfa308f3f8be6c23dcf7",
+      "size": 46981
+    },
+    {
+      "path": "harness/CODE.sha256",
+      "sha256": "adfd84b9391caa29de20ab02106eb53911e77cb5df5942459615ccdc48f57ccf",
+      "size": 22365
+    },
+    {
+      "path": "harness/SOURCES.sha256",
+      "sha256": "6906ab1888f90352dc57ff9852ca90b42f9647055950cd80e69c25b935033bd7",
+      "size": 22365
+    },
+    {
+      "path": "harness/harness-src.tar.gz",
+      "sha256": "151ae7bcc1d11198bb11633ecbd269c86b1c4e5476078b17566353a5af97ec2b",
+      "size": 3451738
+    },
+    {
+      "path": "harness/harness-src.tar.gz.sha256",
+      "sha256": "41856aa9b57f4aef7c0b4211dc086ae3f0cebf047db27d028eb5899586a556ba",
+      "size": 85
+    },
+    {
+      "path": "starter/LICENSE",
+      "sha256": "c31b3812c449f571742f26f51db65810331e15ca53b9ee492f739288da6c6d36",
+      "size": 1104
+    },
+    {
+      "path": "starter/entry.png",
+      "sha256": "083c7be54fb10ee43fe5f3bf98939f543981cefc7486336bd5f67e38ef2943ad",
+      "size": 278443
+    },
+    {
+      "path": "starter/main.ts",
+      "sha256": "eed41e3d592ed49fc689e5af335325871dd5f6394dc395585008af847b15dcd7",
+      "size": 4342
+    }
+  ]
+}
